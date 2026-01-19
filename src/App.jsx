@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import './App.css'
 import Header from './Header.jsx'
 import Search from './Search.jsx'
+import Display from './Display.jsx'
 
 const App = () => {
 
@@ -16,6 +17,7 @@ const App = () => {
       const resposta = await fetch(url);
       const dados = await resposta.json();
       if (dados.Search) {
+        console.log(dados);
         setMovies(dados.Search);
       }
     } catch (error) {
@@ -33,13 +35,10 @@ const App = () => {
   // }, []);
 
   return (
-    <div className='bg-gray-900 text-white h-screen'>
+    <div className='bg-gray-900 text-white min-h-screen'>
       <Header />
       <Search onSearch={searchMovies} />
-      {/* 
-      <Display>
-        <Card />
-      </Display> */}
+      <Display movies={movies} />
     </div>
 
 

@@ -13,7 +13,7 @@ const Search = ({ onSearch }) => {
 
        return (
               <div className='flex justify-center items-center h-16'>
-                     <div className='grid grid-cols-[1fr_auto] items-center w-3/4 rounded-full bg-violet-900 px-4 py-2 shadow-xl 
+                     <div className='grid grid-cols-[1fr_auto] items-center w-full sm:w-3/4 rounded-full bg-violet-900 px-4 py-2 shadow-xl 
                             focus-within:ring-2 focus-within:ring-violet-500 transition-all'>
 
                             <input
