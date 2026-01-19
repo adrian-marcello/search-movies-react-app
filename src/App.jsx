@@ -11,7 +11,7 @@ const App = () => {
     if (!titulo) return;
 
     const api_key = import.meta.env.VITE_API_KEY;
-    const url = `http://www.omdbapi.com/?apikey=${api_key}&page=1&s=${titulo}`;
+    const url = `https://www.omdbapi.com/?apikey=${api_key}&page=1&s=${titulo}`;
 
     try {
       const resposta = await fetch(url);
